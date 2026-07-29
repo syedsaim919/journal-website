@@ -7,64 +7,183 @@
 
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
   <body>
     <header>
-
       <div class="top-bar">
-        <div class="contact-info">
+        <div class="container">
+          <div class="contact-info">
             <ul>
-                <li> <a href="#">1.800.555.8989</a></li>
-                <li> <a href="#">Contact</a></li>
-                <li> <a href="#">FAQ</a>
+              <li><a href="#">1.800.555.8989</a></li>
+              <li><a href="#">Contact</a></li>
+              <li>
+                <a href="#">FAQ</a>
                 <ul>
-                    <li><a href="#">Creat</a></li>
-                    <li><a href="#">Unlimited</a></li>
-                    <li><a href="#">Menus</a></li>
-                </ul></li>
-                <li> <a href="#">order Info</a></li>
+                  <li><a href="#">Creat</a></li>
+                  <li><a href="#">Unlimited</a></li>
+                  <li><a href="#">Menus</a></li>
+                </ul>
+              </li>
+              <li><a href="#">order Info</a></li>
             </ul>
-           
-        </div>
+          </div>
 
-
-        <div class="site-settings">
+          <div class="site-settings">
             <ul>
-                <li><a href="#">English</a>
+              <li>
+                <a href="#">English</a>
                 <ul>
-                    <li><a href="#">Español</a></li>
-                    <li><a href="#">عربي</a></li>
-                    <li><a href="#">English</a></li>
-                </ul></li>
-                <li><a href="#">$USD</a>
+                  <li><a href="#">Español</a></li>
+                  <li><a href="#">عربي</a></li>
+                  <li><a href="#">English</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="#">$USD</a>
                 <ul>
-                    <li>€EUR</li>
-                    <li>£GBP</li>
-                    <li>$USD</li>
-                </ul></li>
+                  <li><a href="#">€EUR</a></li>
+                  <li><a href="#">£GBP</a></li>
+                  <li><a href="#">$USD</a></li>
+                </ul>
+              </li>
             </ul>
-        </div>
+          </div>
 
-
-        <div class="social-links">
+          <div class="social-links">
             <ul>
-                <li>100k</li>
-                <li>19k</li>
-                <li>40k</li>
-                <li>12k</li>
+              <li>100k</li>
+              <li>19k</li>
+              <li>40k</li>
+              <li>12k</li>
             </ul>
+          </div>
         </div>
       </div>
 
       <div class="main-header">
-        <div class="logo"></div>
-        <div class="search-box"></div>
-        <div class="header-actions"></div>
+        <div class="container">
+          <div class="logo">
+            <a href="#">
+              <img src="images/logo/logo-1x.png" alt="Logo" />
+            </a>
+          </div>
+
+          <div class="search-box">
+            <form>
+              <select>
+                <option>All</option>
+              </select>
+
+              <input type="text" placeholder="Search here..." />
+
+              <button type="submit">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="header-actions">
+            <div class="action-links">
+              <a href="#">
+                <i class="fa-regular fa-user"></i>
+                Account
+              </a>
+
+              <a href="#">
+                <i class="fa-regular fa-heart"></i>
+                Wishlist
+              </a>
+
+              <a href="#">
+                <i class="fa-solid fa-code-compare"></i>
+                Compare
+              </a>
+            </div>
+
+            <div class="cart">
+              <a href="#">
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <div class="cart-info">
+                  <span>0 Items</span>
+                  <span>$0.00</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="navbar">
-        <div class="all-departments"></div>
-        <div class="nav-menu"></div>
+        <div class="container">
+          <div class="all-departments">
+            <a href="#">
+              <span class="menu-icon">
+                <i class="fa-solid fa-bars"></i>
+              </span>
+              <span class="department-text">All Departments</span>
+              <span class="arrow-icon">
+                <i class="fa-solid fa-angle-down"></i>
+              </span>
+            </a>
+          </div>
+
+          <div class="nav-menu">
+    <ul>
+        <li><a href="#">Home</a></li>
+
+       <li class="dropdown">
+    <a href="#">
+        Shop
+        <i class="fa-solid fa-angle-down"></i>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a href="#">Shop Layout</a></li>
+        <li><a href="#">Product</a></li>
+       <li class="dropdown">
+    <a href="#">
+        Categories
+        <i class="fa-solid fa-angle-down"></i>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Fashion</a></li>
+        <li><a href="#">Accessories</a></li>
+    </ul>
+</li>
+    </ul>
+</li>
+
+        <li>
+            <a href="#">
+                Categories
+                <i class="fa-solid fa-angle-down"></i>
+            </a>
+        </li>
+
+      <li class="dropdown">
+    <a href="#">
+        Pages
+        <i class="fa-solid fa-angle-down"></i>
+    </a>
+
+    <ul class="dropdown-menu">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">FAQ</a></li>
+    </ul>
+</li>
+
+        <li><a href="#">Blog</a></li>
+    </ul>
+</div>
+        </div>
       </div>
     </header>
 
